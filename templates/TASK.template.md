@@ -1,0 +1,13 @@
+# Task Title
+
+## Context
+- ...
+
+## Plan
+- ...
+
+## Status
+- ...
+
+## Notes
+- ...

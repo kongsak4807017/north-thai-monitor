@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thailand Intelligence Monitor | Situation Awareness Center</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css?v=4">
+</head>
+
+<body class="world-monitor-theme">
+    <!-- Facebook SDK for JavaScript -->
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/th_TH/sdk.js#xfbml=1&version=v19.0"></script>
+
+    <div class="app-container">
+        <!-- Background Map -->
+        <div id="map" class="main-map"></div>
+
+        <!-- HUD Layer -->
+        <div class="hud-layer">
+            <!-- TOP BAR: System Status -->
+            <header class="hud-header">
+                <div class="header-segment left">
+                    <div class="logo-container">
+                        <i class="fas fa-crosshairs pulse-cyan"></i>
+                        <span class="logo-text">TH-INTEL <span class="v-line">|</span> SITUATION AWARENESS</span>
+                    </div>
+                </div>
+                <div class="header-segment center">
+                    <div class="system-clock" id="hud-clock">00:00:00</div>
+                </div>
+                <div class="header-segment right">
+                    <div class="status-indicators">
+                        <div class="indicator"><span class="label">SCANNING</span> <span
+                                class="status active">ACTIVE</span></div>
+                        <div class="indicator"><span class="label">DATABASE</span> <span class="status"
+                                id="db-status">SYNCING</span></div>
+                        <button class="settings-btn" id="open-settings"><i class="fas fa-sliders-h"></i></button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- SIDEBAR LEFT: Intelligence Feed -->
+            <aside class="hud-panel side-left">
+                <div class="panel-tag">INTELLIGENCE FEED</div>
+
+                <!-- Regional Filter Bar -->
+                <div class="region-filter-bar">
+                    <button class="filter-chip active" data-region="all">ALL</button>
+                    <button class="filter-chip" data-region="national">NAT</button>
+                    <button class="filter-chip" data-region="north">NTH</button>
+                    <button class="filter-chip" data-region="northeast">NES</button>
+                    <button class="filter-chip" data-region="central">CEN</button>
+                    <button class="filter-chip" data-region="south">STH</button>
+                </div>
+
+                <div class="panel-content feed-container" id="news-feed">
+                    <div class="loading-scanner">
+                        <div class="scanner-bar"></div>
+                        <span>INITIALIZING INTEL SCAN...</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- SIDEBAR RIGHT: Sector Analysis -->
+            <aside class="hud-panel side-right">
+                <div class="panel-tag">SECTOR ANALYSIS</div>
+                <div class="panel-content">
+                    <div class="stat-group">
+                        <div class="stat-card">
+                            <span class="stat-label">TOTAL OBJECTS</span>
+                            <span class="stat-value cyan" id="total-objects">0</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-label">CRITICAL THREATS</span>
+                            <span class="stat-value red" id="critical-threats">0</span>
+                        </div>
+                    </div>
+
+                    <div class="panel-tag sub">REGIONAL ACTIVITY</div>
+                    <div class="region-stats" id="region-list">
+                        <!-- Region stats will be injected here -->
+                    </div>
+
+                    <div class="panel-tag sub"
+                        style="display: flex; justify-content: space-between; align-items: center;">
+                        <span>SOCIAL PULSE</span>
+                        <div id="social-pulse-controls"></div>
+                    </div>
+                    <div class="social-feed-scrollable" id="social-feed">
+                        <!-- Social items -->
+                    </div>
+                </div>
+            </aside>
+
+            <!-- BOTTOM BAR: Layer Control -->
+            <footer class="hud-footer">
+                <div class="layer-controls">
+                    <button class="layer-btn active" data-layer="news"><i class="fas fa-newspaper"></i> NEWS</button>
+                    <button class="layer-btn active" data-layer="social"><i class="fas fa-share-alt"></i>
+                        SOCIAL</button>
+                    <button class="layer-btn active" data-layer="cams"><i class="fas fa-video"></i> LIVE CAMS</button>
+                    <button class="layer-btn" data-layer="disaster"><i class="fas fa-exclamation-triangle"></i>
+                        THREATS</button>
+                </div>
+            </footer>
+        </div>
+
+        <!-- SETTINGS OVERLAY -->
+        <div class="settings-overlay" id="settings-ui">
+            <div class="settings-window">
+                <div class="window-header">
+                    <h3><i class="fas fa-tools"></i> SYSTEM CONFIGURATION</h3>
+                    <button id="close-settings" class="btn-icon"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="window-body">
+                    <div class="settings-tabs">
+                        <button class="s-tab active" data-tab="sources">RESOURCES</button>
+                        <button class="s-tab" data-tab="watchlist">FB WATCHLIST</button>
+                        <button class="s-tab" data-tab="manage_cams">LIVE CAM</button>
+                        <button class="s-tab" data-tab="logs">MEMORY LOG</button>
+                    </div>
+                    <div id="settings-tab-content" class="tab-content">
+                        <!-- Content will be dynamic -->
+                    </div>
+                    <div class="window-footer">
+                        <button id="save-settings" class="action-btn" style="display: none;">APPLY
+                            CONFIGURATION</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts: Leaflet FIRST, then Map, then App -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/map.js?v=4"></script>
+    <script src="js/demo_data.js?v=4"></script>
+    <script src="js/social.js?v=4"></script>
+    <script src="js/memory_log.js?v=4"></script>
+    <script src="js/app.js?v=4"></script>
+    <script>
+        // HUD Clock Logic
+        function updateClock() {
+            const now = new Date();
+            document.getElementById('hud-clock').innerText = now.toLocaleTimeString('th-TH', { hour12: false });
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+</body>
+
+</html>

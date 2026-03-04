@@ -1,0 +1,340 @@
+{
+  "last_updated": "2025-02-27",
+  "description": "Thailand National and Regional News Sources across all platforms",
+  "national_sources": {
+    "rss": [
+      {
+        "name": "Thairath Latest",
+        "url": "https://www.thairath.co.th/rss/news",
+        "priority": "high"
+      },
+      {
+        "name": "KhaoSod Latest",
+        "url": "https://www.khaosod.co.th/feed",
+        "priority": "high"
+      },
+      {
+        "name": "Matichon Latest",
+        "url": "https://www.matichon.co.th/feed",
+        "priority": "high"
+      },
+      {
+        "name": "Thai PBS News",
+        "url": "https://www.thaipbs.or.th/rss/news",
+        "priority": "high"
+      },
+      {
+        "name": "Manager Online",
+        "url": "https://mgronline.com/rss/breakingnews",
+        "priority": "high"
+      },
+      {
+        "name": "Dailynews",
+        "url": "https://www.dailynews.co.th/feed",
+        "priority": "high"
+      }
+    ],
+    "social_media": {
+      "facebook_public": [
+        "thairath",
+        "MatichonOnline",
+        "khaosod",
+        "ThaiPBSFan",
+        "Ch3ThailandNews",
+        "ch7hdnews",
+        "one31thailand",
+        "WorkpointNews",
+        "amarintvhd",
+        "PPTVHD36",
+        "DoctorEkkapob",
+        "DoctorEkkapob"
+      ],
+      "youtube_channels": [
+        "thairathonline",
+        "matichonTV",
+        "KhaosodTV",
+        "ThaiPBS",
+        "Ch3ThailandNews",
+        "ch7hdnews",
+        "one31official",
+        "WorkpointOfficial",
+        "AMARINTVHD",
+        "PPTVHD36"
+      ],
+      "twitter_x": [
+        "@Thairath_News",
+        "@MatichonOnline",
+        "@KhaosodOnline",
+        "@ThaiPBS",
+        "@Ch3ThailandNews",
+        "@ch7hd",
+        "@onehdthailand",
+        "@workpoint_news"
+      ],
+      "tiktok_accounts": [
+        "@thairath_news",
+        "@khaosodonline",
+        "@thaipbs",
+        "@ch3thailandnews",
+        "@ch7hd_news",
+        "@onenews31",
+        "@amarintvhd"
+      ]
+    }
+  },
+  "zones": {
+    "national": {
+      "name": "ส่วนกลาง",
+      "name_en": "National",
+      "keywords": [
+        "กทม",
+        "กรุงเทพ",
+        "ส่วนกลาง",
+        "ประเทศไทย",
+        "ทั่วประเทศ"
+      ]
+    },
+    "north": {
+      "name": "ภาคเหนือ",
+      "name_en": "North",
+      "keywords": [
+        "ภาคเหนือ",
+        "เชียงใหม่",
+        "เชียงราย",
+        "ลำปาง",
+        "ลำพูน",
+        "แม่ฮ่องสอน",
+        "พะเยา",
+        "แพร่",
+        "น่าน",
+        "อุตรดิตถ์",
+        "ตาก",
+        "พิษณุโลก",
+        "สุโขทัย",
+        "เพชรบูรณ์",
+        "พิจิตร",
+        "นครสวรรค์",
+        "กำแพงเพชร"
+      ],
+      "sources": {
+        "facebook": [
+          "chiangmainews",
+          "nakornchiangrainews"
+        ],
+        "youtube": [
+          "@ThaiPBSNorth"
+        ]
+      }
+    },
+    "northeast": {
+      "name": "ภาคอีสาน",
+      "name_en": "Northeast",
+      "keywords": [
+        "ภาคอีสาน",
+        "ตะวันออกเฉียงเหนือ",
+        "นครราชสีมา",
+        "โคราช",
+        "ขอนแก่น",
+        "อุบลราชธานี",
+        "อุดรธานี",
+        "บุรีรัมย์",
+        "ศรีสะเกษ",
+        "สุรินทร์",
+        "ร้อยเอ็ด",
+        "มหาสารคาม",
+        "สกลนคร",
+        "ชัยภูมิ",
+        "กาฬสินธุ์",
+        "หนองคาย",
+        "มุกดาหาร",
+        "หนองบัวลำภู",
+        "เลย",
+        "นครพนม",
+        "อำนาจเจริญ",
+        "ยโสธร",
+        "บึงกาฬ"
+      ],
+      "sources": {
+        "facebook": [
+          "koratdaily",
+          "udonthaniupdate"
+        ],
+        "youtube": [
+          "@ThaiPBSNE"
+        ]
+      }
+    },
+    "central": {
+      "name": "ภาคกลาง",
+      "name_en": "Central",
+      "keywords": [
+        "ภาคกลาง",
+        "นนทบุรี",
+        "ปทุมธานี",
+        "สมุทรปราการ",
+        "สมุทรสาคร",
+        "สมุทรสงคราม",
+        "นครปฐม",
+        "อยุธยา",
+        "อ่างทอง",
+        "สระบุรี",
+        "สิงห์บุรี",
+        "ชัยนาท",
+        "ลพบุรี",
+        "สุพรรณบุรี"
+      ],
+      "sources": {
+        "facebook": [
+          "ayutthayacitypr"
+        ]
+      }
+    },
+    "east": {
+      "name": "ภาคตะวันออก",
+      "name_en": "East",
+      "keywords": [
+        "ภาคตะวันออก",
+        "ชลบุรี",
+        "พัทยา",
+        "ระยอง",
+        "จันทบุรี",
+        "ตราด",
+        "ฉะเชิงเทรา",
+        "ปราจีนบุรี",
+        "สระแก้ว",
+        "นครนายก"
+      ],
+      "sources": {
+        "facebook": [
+          "pattayaupdatenews"
+        ]
+      }
+    },
+    "west": {
+      "name": "ภาคตะวันตก",
+      "name_en": "West",
+      "keywords": [
+        "ภาคตะวันตก",
+        "ราชบุรี",
+        "กาญจนบุรี",
+        "สุพรรณบุรี",
+        "เพชรบุรี",
+        "ประจวบคีรีขันธ์",
+        "หัวหิน"
+      ],
+      "sources": {
+        "facebook": [
+          "huahintoday"
+        ]
+      }
+    },
+    "south": {
+      "name": "ภาคใต้",
+      "name_en": "South",
+      "keywords": [
+        "ภาคใต้",
+        "ภูเก็ต",
+        "สุราษฎร์ธานี",
+        "นครศรีธรรมราช",
+        "กระบี่",
+        "ชุมพร",
+        "ระนอง",
+        "พังงา",
+        "ตรัง",
+        "พัทลุง",
+        "สตูล",
+        "สงขลา",
+        "ยะลา",
+        "ปัตตานี",
+        "นราธิวาส",
+        "ยะลา",
+        "หาดใหญ่"
+      ],
+      "sources": {
+        "facebook": [
+          "phuketandamannews"
+        ],
+        "youtube": [
+          "@ThaiPBSSouth"
+        ]
+      }
+    }
+  },
+  "keywords": {
+    "disaster": [
+      "น้ำท่วม",
+      "ดินถล่ม",
+      "ไฟป่า",
+      "แผ่นดินไหว",
+      "ภัยแล้ง",
+      "สึนามิ",
+      "พายุ",
+      "วาตภัย",
+      "อุทกภัย",
+      "flood",
+      "landslide",
+      "wildfire"
+    ],
+    "health": [
+      "ไข้เลือดออก",
+      "โรคระบาด",
+      "PM2.5",
+      "หมอกควัน",
+      "โควิด",
+      "ฝีดาษลิง",
+      "ไวรัส",
+      "dengue",
+      "epidemic",
+      "covid"
+    ],
+    "security": [
+      "อุบัติเหตุ",
+      "ยาเสพติด",
+      "อาชญากรรม",
+      "ฆาตกรรม",
+      "ปล้น",
+      "กราดยิง",
+      "ความมั่นคง",
+      "accident",
+      "drug",
+      "crime"
+    ],
+    "economy": [
+      "ราคา",
+      "การเกษตร",
+      "ท่องเที่ยว",
+      "หุ้น",
+      "เศรษฐกิจ",
+      "ส่งออก",
+      "เงินเฟ้อ",
+      "ดอกเบี้ย",
+      "price",
+      "agriculture",
+      "tourism",
+      "economy"
+    ],
+    "social": [
+      "การศึกษา",
+      "คุณภาพชีวิต",
+      "ความยากจน",
+      "ประท้วง",
+      "ชุมนุม",
+      "สังคม",
+      "education",
+      "poverty",
+      "protest"
+    ],
+    "politics": [
+      "การเมือง",
+      "เลือกตั้ง",
+      "นายก",
+      "รัฐบาล",
+      "พรรค",
+      "สภา",
+      "มติ",
+      "politics",
+      "election",
+      "government"
+    ]
+  }
+}

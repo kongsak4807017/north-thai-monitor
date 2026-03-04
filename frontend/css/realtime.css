@@ -1,0 +1,270 @@
+/* Realtime Features CSS */
+
+/* New & Live Badges */
+.new-badge {
+    background: linear-gradient(135deg, #10b981, #059669);
+    color: white;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    animation: pulse 2s infinite;
+    margin-left: 0.5rem;
+}
+
+.live-badge {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    padding: 0.15rem 0.5rem;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    animation: pulse 1s infinite;
+    margin-left: 0.5rem;
+}
+
+.live-indicator {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    text-align: center;
+    margin-top: 0.5rem;
+    animation: pulse 2s infinite;
+}
+
+/* Social Item Styles */
+.social-item-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.social-item {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+    transition: background 0.2s;
+}
+
+.social-item:hover {
+    background: var(--bg-hover);
+}
+
+.social-item.new {
+    background: rgba(59, 130, 246, 0.1);
+    border-left: 3px solid var(--accent-blue);
+}
+
+.social-item.live {
+    background: rgba(239, 68, 68, 0.1);
+    border-left: 3px solid var(--severity-critical);
+}
+
+.social-item-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.social-author {
+    font-weight: 500;
+    font-size: 0.85rem;
+    flex: 1;
+}
+
+.social-content {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin: 0.5rem 0;
+}
+
+.social-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.social-engagement i {
+    margin-right: 0.25rem;
+}
+
+/* Social Card Enhancements */
+.social-card.new {
+    animation: highlight 2s ease;
+}
+
+.social-card.live {
+    border: 2px solid var(--severity-critical);
+    animation: pulse-border 2s infinite;
+}
+
+@keyframes highlight {
+    0% { background: rgba(59, 130, 246, 0.3); }
+    100% { background: var(--bg-secondary); }
+}
+
+@keyframes pulse-border {
+    0%, 100% { border-color: var(--severity-critical); }
+    50% { border-color: transparent; }
+}
+
+/* Alert Notifications */
+.alert-notification {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    width: 380px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius);
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    z-index: 3000;
+    animation: slideIn 0.3s ease;
+    border-left: 4px solid;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+
+.alert-notification.critical {
+    border-left-color: var(--severity-critical);
+    background: linear-gradient(135deg, var(--bg-secondary), rgba(220, 38, 38, 0.1));
+}
+
+.alert-notification.high {
+    border-left-color: var(--severity-high);
+    background: linear-gradient(135deg, var(--bg-secondary), rgba(234, 88, 12, 0.1));
+}
+
+.alert-notification.medium {
+    border-left-color: var(--severity-medium);
+}
+
+.alert-notification.low {
+    border-left-color: var(--severity-low);
+}
+
+.alert-notification-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.alert-notification-content {
+    flex: 1;
+}
+
+.alert-notification-content h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.alert-notification-content p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.5rem;
+}
+
+.alert-notification-content .alert-location {
+    font-size: 0.8rem;
+    color: var(--accent-blue);
+}
+
+.alert-notification-close {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.25rem;
+}
+
+.alert-notification-close:hover {
+    color: var(--text-primary);
+}
+
+/* Alert Item Actions */
+.btn-resolve {
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--accent-green);
+    border: none;
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-resolve:hover {
+    background: var(--accent-green);
+    color: white;
+}
+
+.alert-location {
+    cursor: pointer;
+    color: var(--accent-blue);
+}
+
+.alert-location:hover {
+    text-decoration: underline;
+}
+
+/* Realtime Status */
+.realtime-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    background: rgba(16, 185, 129, 0.1);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: var(--accent-green);
+}
+
+.realtime-status::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: var(--accent-green);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+/* Animations */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-muted);
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}

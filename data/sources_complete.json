@@ -1,0 +1,476 @@
+{
+  "metadata": {
+    "title": "แหล่งข่าว Social Media ภาคเหนือ 8 จังหวัด",
+    "description": "รวบรวมแหล่งข่าวจริงจากสื่อท้องถิ่นและสื่อภาคเหนือ",
+    "last_updated": "2025-02-15",
+    "version": "2.0"
+  },
+  "provinces": {
+    "เชียงใหม่": {
+      "facebook": [
+        {
+          "name": "เชียงใหม่ CM108",
+          "page_id": "chiangmai108",
+          "url": "https://www.facebook.com/chiangmai108",
+          "followers": "1.5M+",
+          "category": "ชุมชนข่าว",
+          "priority": "high"
+        },
+        {
+          "name": "เชียงใหม่นิวส์",
+          "page_id": "chiangmainews",
+          "url": "https://www.facebook.com/chiangmainews",
+          "followers": "1.4M+",
+          "category": "หนังสือพิมพ์",
+          "priority": "high"
+        },
+        {
+          "name": "PR Chiangmai",
+          "page_id": "ChiangmaiPR",
+          "url": "https://www.facebook.com/ChiangmaiPR",
+          "followers": "100K+",
+          "category": "ประชาสัมพันธ์",
+          "priority": "high"
+        },
+        {
+          "name": "สำนักงานประชาสัมพันธ์จังหวัดเชียงใหม่",
+          "page_id": "PRDChiangMai",
+          "url": "https://www.facebook.com/PRDChiangMai",
+          "followers": "80K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        }
+      ],
+      "youtube": [
+        {
+          "name": "NBT - ภาคเหนือ",
+          "channel_id": "@nbtchiangmai5921",
+          "url": "https://www.youtube.com/@nbtchiangmai5921",
+          "subscribers": "18K+",
+          "priority": "high"
+        },
+        {
+          "name": "NBT North chiangmai",
+          "channel_id": "@11cmtv",
+          "url": "https://www.youtube.com/@11cmtv",
+          "subscribers": "25K+",
+          "priority": "high"
+        },
+        {
+          "name": "ภาคเหนือรายวัน",
+          "channel_id": "@-phaknuadaily9199",
+          "url": "https://www.youtube.com/@-phaknuadaily9199",
+          "subscribers": "1.4K+",
+          "priority": "medium"
+        }
+      ],
+      "tiktok": [
+        {
+          "name": "เชียงใหม่ CM108",
+          "handle": "@cm108.com",
+          "url": "https://www.tiktok.com/@cm108.com",
+          "followers": "100K+",
+          "priority": "high"
+        },
+        {
+          "name": "เหนือข่าว",
+          "handle": "@chayinnews",
+          "url": "https://www.tiktok.com/@chayinnews",
+          "followers": "81K+",
+          "priority": "high"
+        }
+      ],
+      "twitter": [
+        {
+          "name": "Chiang Mai News",
+          "handle": "@chiangmainews",
+          "url": "https://x.com/chiangmainews",
+          "priority": "medium"
+        }
+      ],
+      "website": [
+        {
+          "name": "CM108",
+          "url": "https://www.cm108.com",
+          "priority": "high"
+        },
+        {
+          "name": "Chiang Mai News",
+          "url": "https://www.chiangmainews.co.th",
+          "priority": "high"
+        }
+      ]
+    },
+    "เชียงราย": {
+      "facebook": [
+        {
+          "name": "เชียงราย108",
+          "page_id": "chiangrai108",
+          "url": "https://www.facebook.com/chiangrai108",
+          "followers": "162K+",
+          "category": "ชุมชนข่าว",
+          "priority": "high"
+        },
+        {
+          "name": "นครเชียงรายนิวส์",
+          "page_id": "nakornchiangrainews",
+          "url": "https://www.facebook.com/nakornchiangrainews",
+          "followers": "83K+",
+          "category": "หนังสือพิมพ์",
+          "priority": "high"
+        },
+        {
+          "name": "สำนักงานประชาสัมพันธ์จังหวัดเชียงราย",
+          "page_id": "Samnaknganprachasamphan",
+          "url": "https://www.facebook.com/Samnaknganprachasamphan",
+          "followers": "56K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "ข่าวเชียงราย ทันเหตุการณ์",
+          "page_id": "NewsChiangrai",
+          "url": "https://www.facebook.com/NewsChiangrai",
+          "followers": "40K+",
+          "category": "ข่าวสด",
+          "priority": "medium"
+        },
+        {
+          "name": "เจียงฮายอัปเดต",
+          "page_id": "เจียงฮายอัปเดต-Chiang-Rai-Update-100053453157188",
+          "url": "https://www.facebook.com/p/เจียงฮายอัปเดต-Chiang-Rai-Update-100053453157188",
+          "followers": "30K+",
+          "category": "ข่าวอัปเดต",
+          "priority": "medium"
+        }
+      ],
+      "website": [
+        {
+          "name": "ท้องถิ่นนิวส์",
+          "url": "http://www.localnews2010.com",
+          "priority": "medium"
+        },
+        {
+          "name": "Chiang Rai News",
+          "url": "https://www.chiangrainews.net",
+          "priority": "medium"
+        },
+        {
+          "name": "นครเชียงรายนิวส์",
+          "url": "https://nakornchiangrainews.com",
+          "priority": "high"
+        }
+      ]
+    },
+    "ลำพูน": {
+      "facebook": [
+        {
+          "name": "สำนักงานประชาสัมพันธ์จังหวัดลำพูน",
+          "page_id": "PRLAMPHUN",
+          "url": "https://www.facebook.com/PRLAMPHUN",
+          "followers": "48K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "ข่าวลำพูน",
+          "page_id": "LamphunNewsV2",
+          "url": "https://www.facebook.com/LamphunNewsV2",
+          "followers": "35K+",
+          "category": "ข่าวทั่วไป",
+          "priority": "medium"
+        },
+        {
+          "name": "หนังสือพิมพ์สื่อลำพูน",
+          "page_id": "Suelamphun5",
+          "url": "https://www.facebook.com/Suelamphun5",
+          "followers": "25K+",
+          "category": "หนังสือพิมพ์",
+          "priority": "medium"
+        },
+        {
+          "name": "ลำพูนนิวส์",
+          "page_id": "ลำพูนนิวส์-100063655504815",
+          "url": "https://www.facebook.com/p/ลำพูนนิวส์-100063655504815",
+          "followers": "20K+",
+          "category": "ข่าว",
+          "priority": "medium"
+        },
+        {
+          "name": "สวท.ลำพูน FM 95",
+          "page_id": "radiolpnfm95",
+          "url": "https://www.facebook.com/radiolpnfm95",
+          "followers": "15K+",
+          "category": "วิทยุ",
+          "priority": "medium"
+        }
+      ]
+    },
+    "ลำปาง": {
+      "facebook": [
+        {
+          "name": "Lampang Channel",
+          "page_id": "Lampang-channel-100083352216571",
+          "url": "https://www.facebook.com/p/Lampang-channel-100083352216571",
+          "followers": "113K+",
+          "category": "ข่าว-บันเทิง",
+          "priority": "high"
+        },
+        {
+          "name": "ช่องข่าวลำปาง",
+          "page_id": "ChannelNewsLampang",
+          "url": "https://www.facebook.com/ChannelNewsLampang",
+          "followers": "80K+",
+          "category": "ข่าว",
+          "priority": "high"
+        },
+        {
+          "name": "สำนักงานประชาสัมพันธ์จังหวัดลำปาง",
+          "page_id": "PRLampangProvince",
+          "url": "https://www.facebook.com/PRLampangProvince",
+          "followers": "45K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "LPCM News",
+          "page_id": "lpcmnews",
+          "url": "https://www.facebook.com/lpcmnews",
+          "followers": "40K+",
+          "category": "ข่าว",
+          "priority": "medium"
+        },
+        {
+          "name": "ข่าวสารลำปางนิวส์",
+          "page_id": "lpnewsOnline",
+          "url": "https://www.facebook.com/lpnewsOnline",
+          "followers": "35K+",
+          "category": "ข่าว",
+          "priority": "medium"
+        },
+        {
+          "name": "ข่าวลำปางออนไลน์",
+          "page_id": "lampangOnlineNews",
+          "url": "https://www.facebook.com/lampangOnlineNews",
+          "followers": "25K+",
+          "category": "ข่าวออนไลน์",
+          "priority": "medium"
+        },
+        {
+          "name": "ลานนาโพสต์",
+          "page_id": "lannapost",
+          "url": "https://www.facebook.com/lannapost",
+          "followers": "50K+",
+          "category": "ข่าว",
+          "priority": "medium"
+        }
+      ]
+    },
+    "พะเยา": {
+      "facebook": [
+        {
+          "name": "พะเยาทีวี",
+          "page_id": "phayaotv",
+          "url": "https://www.facebook.com/phayaotv",
+          "followers": "307K+",
+          "category": "สื่อชุมชน",
+          "priority": "high"
+        },
+        {
+          "name": "สนง.ประชาสัมพันธ์จังหวัดพะเยา",
+          "page_id": "prphayao2560",
+          "url": "https://www.facebook.com/prphayao2560",
+          "followers": "60K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "จังหวัดพะเยา",
+          "page_id": "phayao56000",
+          "url": "https://www.facebook.com/phayao56000",
+          "followers": "50K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "สำนักงานส่งเสริมการปกครองท้องถิ่นพะเยา",
+          "page_id": "localphayao",
+          "url": "https://www.facebook.com/localphayao",
+          "followers": "25K+",
+          "category": "ท้องถิ่น",
+          "priority": "medium"
+        }
+      ],
+      "website": [
+        {
+          "name": "สำนักงานประชาสัมพันธ์พะเยา",
+          "url": "https://phayao.prd.go.th",
+          "priority": "medium"
+        }
+      ]
+    },
+    "แพร่": {
+      "facebook": [
+        {
+          "name": "ทันข่าวเมืองแพร่",
+          "page_id": "Tnewsphrae",
+          "url": "https://www.facebook.com/Tnewsphrae",
+          "followers": "160K+",
+          "category": "ข่าว",
+          "priority": "high"
+        },
+        {
+          "name": "แพร่ข่าว ออนไลน์",
+          "page_id": "phraekaw",
+          "url": "https://www.facebook.com/phraekaw",
+          "followers": "141K+",
+          "category": "หนังสือพิมพ์",
+          "priority": "high"
+        }
+      ],
+      "website": [
+        {
+          "name": "สำนักงานประชาสัมพันธ์แพร่",
+          "url": "https://phrae.prd.go.th",
+          "priority": "medium"
+        }
+      ]
+    },
+    "น่าน": {
+      "facebook": [
+        {
+          "name": "ข่าวเด็ดน่าน",
+          "page_id": "Nankaoded",
+          "url": "https://www.facebook.com/Nankaoded",
+          "followers": "122K+",
+          "category": "ข่าวอาชญากรรม",
+          "priority": "high"
+        },
+        {
+          "name": "ประชาสัมพันธ์จังหวัดน่าน",
+          "page_id": "nanprovince",
+          "url": "https://www.facebook.com/nanprovince",
+          "followers": "55K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "หนังสือพิมพ์น่านนิวส์",
+          "page_id": "หนังสือพิมพ์-น่านนิวส์-ออนไลน์-61552480066058",
+          "url": "https://www.facebook.com/p/หนังสือพิมพ์-น่านนิวส์-ออนไลน์-61552480066058",
+          "followers": "20K+",
+          "category": "หนังสือพิมพ์",
+          "priority": "medium"
+        }
+      ]
+    },
+    "แม่ฮ่องสอน": {
+      "facebook": [
+        {
+          "name": "จังหวัดแม่ฮ่องสอน",
+          "page_id": "maehongsonofficial",
+          "url": "https://www.facebook.com/maehongsonofficial",
+          "followers": "100K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "สำนักงานประชาสัมพันธ์แม่ฮ่องสอน",
+          "page_id": "prmhs",
+          "url": "https://www.facebook.com/prmhs",
+          "followers": "40K+",
+          "category": "รัฐบาล",
+          "priority": "high"
+        },
+        {
+          "name": "แม่ฮ่องสอนรักคุณ",
+          "page_id": "maehongsonloveyou",
+          "url": "https://www.facebook.com/maehongsonloveyou",
+          "followers": "56K+",
+          "category": "ท่องเที่ยว",
+          "priority": "medium"
+        },
+        {
+          "name": "สวท.แม่ฮ่องสอน",
+          "page_id": "radioms.prd3",
+          "url": "https://www.facebook.com/radioms.prd3",
+          "followers": "20K+",
+          "category": "วิทยุ",
+          "priority": "medium"
+        }
+      ],
+      "website": [
+        {
+          "name": "เว็บไซต์จังหวัดแม่ฮ่องสอน",
+          "url": "https://www.maehongson.go.th",
+          "priority": "high"
+        }
+      ]
+    }
+  },
+  "regional_sources": {
+    "youtube": [
+      {
+        "name": "ThaiPBS North",
+        "channel_id": "@ThaiPBSNorth",
+        "url": "https://www.youtube.com/@ThaiPBSNorth",
+        "subscribers": "100K+",
+        "coverage": "ทุกจังหวัดภาคเหนือ",
+        "priority": "high"
+      }
+    ],
+    "facebook": [
+      {
+        "name": "Thai PBS",
+        "page_id": "ThaiPBS",
+        "url": "https://www.facebook.com/ThaiPBS",
+        "followers": "5M+",
+        "coverage": "ทั่วประเทศ",
+        "priority": "high"
+      },
+      {
+        "name": "ไทยรัฐ",
+        "page_id": "thairath",
+        "url": "https://www.facebook.com/thairath",
+        "followers": "10M+",
+        "coverage": "ทั่วประเทศ",
+        "priority": "high"
+      },
+      {
+        "name": "สำนักงานประชาสัมพันธ์เขต 3",
+        "page_id": "prdregion3",
+        "url": "https://www.facebook.com/prdregion3",
+        "coverage": "ภาคเหนือตอนบน 8 จังหวัด",
+        "priority": "high"
+      }
+    ],
+    "website": [
+      {
+        "name": "สำนักงานประชาสัมพันธ์เขต 3",
+        "url": "https://region3.prd.go.th",
+        "coverage": "ภาคเหนือตอนบน",
+        "priority": "high"
+      },
+      {
+        "name": "ภาคเหนือรายวัน",
+        "url": "https://www.phaknuadaily.com",
+        "coverage": "ภาคเหนือ",
+        "priority": "medium"
+      },
+      {
+        "name": "คนล้านนา",
+        "url": "https://konlanna.com",
+        "coverage": "ภาคเหนือ",
+        "priority": "medium"
+      }
+    ]
+  },
+  "stats": {
+    "total_facebook_pages": 42,
+    "total_youtube_channels": 4,
+    "total_tiktok_accounts": 3,
+    "total_twitter_accounts": 1,
+    "total_websites": 12,
+    "total_sources": 62
+  }
+}
