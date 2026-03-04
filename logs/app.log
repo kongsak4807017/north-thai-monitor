@@ -32847,3 +32847,485 @@ Call log:
 
 
 2026-03-04 13:09:41.474 | INFO     | app.services.rss_crawler:crawl_all:232 - Starting crawl of 4 active sources from DB...
+2026-03-04 13:09:57.967 | INFO     | app.services.rss_crawler:crawl_all:232 - Starting crawl of 4 active sources from DB...
+2026-03-04 13:10:02.751 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:03.197 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:03.395 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: BYD ลดราคารถไฟฟ้าสูงสุดถึง 130,000 บาท จัดโปรโมชั่...
+2026-03-04 13:10:05.470 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:05.637 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:05.827 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ปลัด ก.พลังงาน แย้ม พร้อมใช้แคมเปญประหยัดพลังงานช่...
+2026-03-04 13:10:07.435 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:07.610 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:07.785 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: เปิดภาพชัดๆ “จันทรุปราคาเต็มดวง” สีแดงอิฐ ชมครั้งถ...
+2026-03-04 13:10:09.170 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:09.405 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:09.585 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไต้หวันสั่งฟ้อง 62 ราย โยง "Prince Group" กัมพูชา ...
+2026-03-04 13:10:11.322 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:11.628 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:11.745 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ราคาน้ำมันสหรัฐฯ พุ่ง หลังสงครามตะวันออกกลางปะทุ ก...
+2026-03-04 13:10:13.374 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:13.623 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:13.769 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: แห่ตุนน้ำมัน จันทบุรี-เลย คึกคัก หวั่นสงครามตะวันอ...
+2026-03-04 13:10:15.195 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:15.360 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:15.527 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: การท่าเรือฯ ยืนยันบริการ 5 ท่าเรือหลัก ยังไม่ปรับค...
+2026-03-04 13:10:17.187 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:17.488 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:17.670 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: สว.นันทนา ซัดรัฐบาลรับมือวิกฤตสงครามตะวันออกกลาง แ...
+2026-03-04 13:10:19.271 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:19.440 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:19.614 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “อนุทิน” ไม่ตอบวางตัว “บิ๊กแดง-บิ๊กโด่ง” นั่ง รมว....
+2026-03-04 13:10:21.440 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:21.610 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:21.805 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ราคาทอง 1 บาทวันนี้" 4 มีนาคม 2569 อัปเดตล่าสุด ท...
+2026-03-04 13:10:23.863 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:24.069 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:24.242 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไม่จำเป็นต้องกักตุนน้ำมัน นายกฯ ขอประชาชนใช้ชีวิตป...
+2026-03-04 13:10:25.644 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:25.823 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:25.995 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: 5 เดือนแรก ปีงบ 69 กรมสรรพสามิต จับผู้กระทำผิดกฎหม...
+2026-03-04 13:10:28.342 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:28.755 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:28.880 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ชาวอิหร่านแห่ไว้อาลัยให้นักเรียนที่เสียชีวิตหลังโร...
+2026-03-04 13:10:30.699 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:30.886 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:31.005 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ทรัมป์" ฉุน "สเปน" ขู่สั่งคว่ำบาตรการค้าเบ็ดเสร็จ...
+2026-03-04 13:10:32.506 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:32.585 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ตลาดหุ้นเอเชียดิ่งหนัก “เกาหลีใต้” ต้องระงับการซื้...
+2026-03-04 13:10:34.276 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:34.481 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:34.665 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “โสภณ” บอก สภาฯ เปิดก็ตั้งรัฐบาลได้เลย ไม่รู้มี “พ...
+2026-03-04 13:10:36.257 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:36.439 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:36.625 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ย่านเยาวราชคึกคัก คนแห่ซื้อ-ขายทอง หลังเปิดตลาด "ร...
+2026-03-04 13:10:38.402 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:38.593 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:38.739 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: นายกฯ เปิดการประชุมสมาคมสันนิบาตเทศบาล ย้ำให้ความส...
+2026-03-04 13:10:40.596 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:40.760 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:40.932 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ทรัมป์-รูบิโอ" ให้ข้อมูลขัดแย้ง ปมตัดสินใจส่งกองท...
+2026-03-04 13:10:42.397 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:42.665 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:10:42.823 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: นายกฯ ย้ำ 2 รอบไม่มีประชาชนกักตุนน้ำมัน หลัง “อิหร...
+2026-03-04 13:10:42.828 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Matichon News: 
+2026-03-04 13:10:42.828 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Khaosod Latest: 
+2026-03-04 13:10:42.828 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Thai PBS: 
+2026-03-04 13:10:42.829 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/Thairath Latest: 5 posts
+2026-03-04 13:10:42.839 | INFO     | app.main:crawl_and_store:91 - [RSS] Markers: 0 with location, 0 without location
+2026-03-04 13:10:42.840 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/total: 0 posts
+2026-03-04 13:10:44.589 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:10:45.197 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/thairath
+2026-03-04 13:11:27.555 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:11:27.555 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from thairath
+2026-03-04 13:11:29.023 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:11:29.134 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:11:29.271 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:11:29.272 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/thairath: warning
+2026-03-04 13:11:29.925 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/khaosod
+2026-03-04 13:12:20.931 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:12:20.932 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from khaosod
+2026-03-04 13:12:24.668 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:12:25.561 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:12:25.693 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:12:25.694 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:12:25.694 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/khaosod: 1 posts
+2026-03-04 13:12:25.805 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:12:25.939 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: KhaoSod - ด่วน! กกต.ประกาศรับรอง สส.บัญชีรายชื่อ 100 รายแล้ว...
+2026-03-04 13:12:26.560 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/ThairathChiangraiTeam
+2026-03-04 13:13:14.617 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:13:14.617 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from ThairathChiangraiTeam
+2026-03-04 13:13:16.033 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:13:16.125 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:13:16.315 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: ดอยสุเทพ (0.75)
+2026-03-04 13:13:16.315 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:13:16.315 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/ThairathChiangraiTeam: 1 posts
+2026-03-04 13:13:16.315 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: THAIRATHCHIANGRAITEAM at เชียงใหม่
+2026-03-04 13:13:16.961 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/localnews2010
+2026-03-04 13:13:47.145 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:13:47.146 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from localnews2010
+2026-03-04 13:13:48.562 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:13:48.658 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:13:48.773 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:13:48.773 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/localnews2010: warning
+2026-03-04 13:13:49.424 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/newstransborder
+2026-03-04 13:14:19.629 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:14:19.629 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from newstransborder
+2026-03-04 13:14:21.136 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:14:21.228 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:14:21.367 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:14:21.367 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:14:21.367 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/newstransborder: 1 posts
+2026-03-04 13:14:21.367 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: NEWSTRANSBORDER at เชียงราย
+2026-03-04 13:14:22.021 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/chiangrai108
+2026-03-04 13:14:52.353 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:14:52.354 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from chiangrai108
+2026-03-04 13:14:53.749 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:14:53.854 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:14:54.026 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:14:54.027 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/chiangrai108: warning
+2026-03-04 13:14:54.689 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/profile.php?id=61574553875967
+2026-03-04 13:15:25.271 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:15:25.271 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from profile.php?id=61574553875967
+2026-03-04 13:15:26.690 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:15:26.783 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:15:26.889 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:15:26.890 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/profile.php?id=61574553875967: warning
+2026-03-04 13:15:27.566 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/drdarkth
+2026-03-04 13:15:57.993 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 2 posts from page
+2026-03-04 13:15:57.993 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 2 posts from drdarkth
+2026-03-04 13:15:59.941 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:16:00.159 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:16:00.253 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:16:00.660 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:16:00.725 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:16:00.725 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:16:00.725 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/drdarkth: 1 posts
+2026-03-04 13:16:00.811 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:16:00.866 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: DRDARKTH - ปญอ พอ ๆ กะพวก ผอ แพทย์ที่ชอบมาวุ่นวายกะรองเท้า เน...
+2026-03-04 13:16:01.536 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/testpage123
+2026-03-04 13:16:19.264 | WARNING  | app.services.facebook_web_scraper:get_page_posts:111 - No [role='article'] found, trying alternative selectors...
+2026-03-04 13:16:56.404 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 0 posts from page
+2026-03-04 13:16:56.404 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 0 posts from testpage123
+2026-03-04 13:16:58.104 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:16:58.134 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/testpage123: warning
+2026-03-04 13:16:58.722 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/TheReportersTH
+2026-03-04 13:17:29.973 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:17:29.974 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from TheReportersTH
+2026-03-04 13:17:31.650 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:17:31.743 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:17:31.853 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:17:31.854 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/TheReportersTH: warning
+2026-03-04 13:17:31.871 | INFO     | app.main:crawl_and_store:175 - Intelligence Sync Completed. Added 4 social pulse items (2 with exact location).
+2026-03-04 13:17:31.871 | INFO     | app.services.youtube_service:__init__:87 - ✅ YouTube Service initialized
+2026-03-04 13:17:32.676 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCy1_9rCy5qP2OwaNHIFHnDQ&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:32.774 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCYy8yYa1Y2EtP5J4u2W4czw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:32.847 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCIo6g27IVCZZeb5uX29XXjA&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:32.943 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCr1ttPH1oCvIBFz-GzW1VGw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:33.036 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCK3RGFIOpCjiWkmnmjC3oWA&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:33.134 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCkCwn05r8fZuyPhRWhc1wfg&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:33.224 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UC5wHhXshb0w8eT1-Zl2iSMw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:33.278 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCx2E8M4HDL8A1Hpa4LKzaWQ&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:17:33.278 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] youtube_live/YouTube News Channels: 0 posts
+2026-03-04 13:32:33.287 | INFO     | app.services.rss_crawler:crawl_all:232 - Starting crawl of 4 active sources from DB...
+2026-03-04 13:32:35.419 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:35.695 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:35.921 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “วราวุธ” อู้ฟู่ 765 ล้านพ้นเก้าอี้สส. ครองที่ดินจ....
+2026-03-04 13:32:37.315 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:37.486 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:37.667 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “พี่เต้” เปิดตัวพรรคก้าวล้ำ ชู “กองทัพเจได-กทม.บิน...
+2026-03-04 13:32:39.045 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:39.213 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:39.371 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: แตกตื่นกลัวน้ำมันขาด! ชาวฝรั่งเศสแห่เติมน้ำมัน หลั...
+2026-03-04 13:32:40.701 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:40.882 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:41.041 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “ทนายตั้ม” ขึ้นศาลเผชิญหน้า “เจ๊อ้อย” สู้คดีฉ้อโกง...
+2026-03-04 13:32:42.402 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:42.571 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:42.735 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “เจ๊แมว” บุกผู้ตรวจการแผ่นดิน ร้องเชือด “อนุทิน” โ...
+2026-03-04 13:32:44.344 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:44.549 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:44.698 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: BYD ลดราคารถไฟฟ้าสูงสุดถึง 130,000 บาท จัดโปรโมชั่...
+2026-03-04 13:32:46.346 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:46.511 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:46.695 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ปลัด ก.พลังงาน แย้ม พร้อมใช้แคมเปญประหยัดพลังงานช่...
+2026-03-04 13:32:48.947 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:49.128 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:49.307 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: เปิดภาพชัด “จันทรุปราคาเต็มดวง” สีแดงอิฐ ชมครั้งถั...
+2026-03-04 13:32:50.642 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:50.826 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:51.008 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไต้หวันสั่งฟ้อง 62 ราย โยง "Prince Group" กัมพูชา ...
+2026-03-04 13:32:52.355 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:52.533 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:52.675 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ราคาน้ำมันสหรัฐฯ พุ่ง หลังสงครามตะวันออกกลางปะทุ ก...
+2026-03-04 13:32:54.024 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:54.182 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:54.360 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: แห่ตุนน้ำมัน จันทบุรี-เลย คึกคัก หวั่นสงครามตะวันอ...
+2026-03-04 13:32:55.689 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:55.855 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:56.034 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: การท่าเรือฯ ยืนยันบริการ 5 ท่าเรือหลัก ยังไม่ปรับค...
+2026-03-04 13:32:57.392 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:57.564 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:57.756 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: สว.นันทนา ซัดรัฐบาลรับมือวิกฤตสงครามตะวันออกกลาง แ...
+2026-03-04 13:32:59.116 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:32:59.277 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:32:59.452 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “อนุทิน” ไม่ตอบวางตัว “บิ๊กแดง-บิ๊กโด่ง” นั่ง รมว....
+2026-03-04 13:33:00.786 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:00.942 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:01.148 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ราคาทอง 1 บาทวันนี้" 4 มีนาคม 2569 อัปเดตล่าสุด ท...
+2026-03-04 13:33:02.549 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:02.714 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:02.894 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไม่จำเป็นต้องกักตุนน้ำมัน นายกฯ ขอประชาชนใช้ชีวิตป...
+2026-03-04 13:33:04.240 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:04.419 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:04.596 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: 5 เดือนแรก ปีงบ 69 กรมสรรพสามิต จับผู้กระทำผิดกฎหม...
+2026-03-04 13:33:05.979 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:06.156 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:06.332 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ชาวอิหร่านแห่ไว้อาลัยให้นักเรียนที่เสียชีวิตหลังโร...
+2026-03-04 13:33:07.706 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:07.880 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:08.030 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ทรัมป์" ฉุน "สเปน" ขู่สั่งคว่ำบาตรการค้าเบ็ดเสร็จ...
+2026-03-04 13:33:09.395 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:09.470 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ตลาดหุ้นเอเชียดิ่งหนัก “เกาหลีใต้” ต้องระงับการซื้...
+2026-03-04 13:33:09.516 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Matichon News: 
+2026-03-04 13:33:09.517 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Khaosod Latest: 
+2026-03-04 13:33:09.517 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/Thairath Latest: 5 posts
+2026-03-04 13:33:09.519 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: “วราวุธ” อู้ฟู่ 765 ล้านพ้นเก้าอี้สส. ครองที่ดินจ.... (no exact location)
+2026-03-04 13:33:09.519 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: “พี่เต้” เปิดตัวพรรคก้าวล้ำ ชู “กองทัพเจได-กทม.บิน... (no exact location)
+2026-03-04 13:33:09.520 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: แตกตื่นกลัวน้ำมันขาด! ชาวฝรั่งเศสแห่เติมน้ำมัน หลั... (no exact location)
+2026-03-04 13:33:09.520 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: “ทนายตั้ม” ขึ้นศาลเผชิญหน้า “เจ๊อ้อย” สู้คดีฉ้อโกง... (no exact location)
+2026-03-04 13:33:09.520 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: “เจ๊แมว” บุกผู้ตรวจการแผ่นดิน ร้องเชือด “อนุทิน” โ... (no exact location)
+2026-03-04 13:33:09.524 | INFO     | app.main:crawl_and_store:91 - [RSS] Markers: 0 with location, 5 without location
+2026-03-04 13:33:09.524 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/total: 0 posts
+2026-03-04 13:33:10.862 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:11.491 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/thairath
+2026-03-04 13:33:44.371 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:33:44.371 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from thairath
+2026-03-04 13:33:45.835 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:33:45.933 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:46.074 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:33:46.074 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:33:46.074 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/thairath: 1 posts
+2026-03-04 13:33:46.165 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:33:46.278 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: Thairath - “วราวุธ” โชว์ทรัพย์สิน  765 ล้านหลังพ้นเก้าอี้สส. ...
+2026-03-04 13:33:46.921 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/khaosod
+2026-03-04 13:34:17.319 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:34:17.320 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from khaosod
+2026-03-04 13:34:18.731 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:34:18.815 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:34:18.946 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:34:18.946 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/khaosod: warning
+2026-03-04 13:34:19.592 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/ThairathChiangraiTeam
+2026-03-04 13:34:50.081 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:34:50.082 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from ThairathChiangraiTeam
+2026-03-04 13:34:51.584 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:34:51.748 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:34:51.941 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: ดอยสุเทพ (0.75)
+2026-03-04 13:34:51.941 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:34:51.941 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/ThairathChiangraiTeam: 1 posts
+2026-03-04 13:34:51.941 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: THAIRATHCHIANGRAITEAM at เชียงใหม่
+2026-03-04 13:34:52.657 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/localnews2010
+2026-03-04 13:35:24.334 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:35:24.335 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from localnews2010
+2026-03-04 13:35:25.753 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:35:25.859 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:35:25.969 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:35:25.969 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:35:25.970 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/localnews2010: 1 posts
+2026-03-04 13:35:26.064 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:35:26.132 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: LOCALNEWS2010 - ด่วน!!!!! กกต.ประกาศรับรอง สส.บัญชีรายชื่อ 100 ราย...
+2026-03-04 13:35:26.767 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/newstransborder
+2026-03-04 13:36:01.119 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:36:01.120 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from newstransborder
+2026-03-04 13:36:03.194 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:36:03.296 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:36:03.419 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:36:03.419 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:36:03.419 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/newstransborder: 1 posts
+2026-03-04 13:36:03.419 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: NEWSTRANSBORDER at เชียงราย
+2026-03-04 13:36:04.015 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/chiangrai108
+2026-03-04 13:36:36.067 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:36:36.067 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from chiangrai108
+2026-03-04 13:36:37.503 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:36:37.600 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:36:37.696 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:36:37.696 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/chiangrai108: warning
+2026-03-04 13:36:38.308 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/profile.php?id=61574553875967
+2026-03-04 13:37:10.603 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:37:10.604 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from profile.php?id=61574553875967
+2026-03-04 13:37:12.063 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:37:12.155 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:37:12.247 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 13:37:12.247 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/profile.php?id=61574553875967: warning
+2026-03-04 13:37:12.854 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/drdarkth
+2026-03-04 13:37:44.228 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 2 posts from page
+2026-03-04 13:37:44.228 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 2 posts from drdarkth
+2026-03-04 13:37:45.991 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:37:46.082 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:37:46.164 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:37:46.252 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:37:46.305 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:37:46.305 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/drdarkth: warning
+2026-03-04 13:37:46.931 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/testpage123
+2026-03-04 13:38:04.585 | WARNING  | app.services.facebook_web_scraper:get_page_posts:111 - No [role='article'] found, trying alternative selectors...
+2026-03-04 13:38:41.714 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 0 posts from page
+2026-03-04 13:38:41.714 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 0 posts from testpage123
+2026-03-04 13:38:43.541 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:38:43.571 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/testpage123: warning
+2026-03-04 13:38:44.154 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/TheReportersTH
+2026-03-04 13:39:19.227 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 2 posts from page
+2026-03-04 13:39:19.227 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 2 posts from TheReportersTH
+2026-03-04 13:39:20.691 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:39:20.788 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:39:20.896 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:39:20.975 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:39:21.102 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:39:21.102 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:39:21.102 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/TheReportersTH: 1 posts
+2026-03-04 13:39:21.184 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:39:21.249 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: THEREPORTERSTH - BREAKING: ที่ประชุม กกต.มีมติประกาศรับรอง สส.บัญชี...
+2026-03-04 13:39:21.254 | INFO     | app.main:crawl_and_store:175 - Intelligence Sync Completed. Added 5 social pulse items (2 with exact location).
+2026-03-04 13:39:21.254 | INFO     | app.services.youtube_service:__init__:87 - ✅ YouTube Service initialized
+2026-03-04 13:39:21.952 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCy1_9rCy5qP2OwaNHIFHnDQ&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.013 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCYy8yYa1Y2EtP5J4u2W4czw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.067 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCIo6g27IVCZZeb5uX29XXjA&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.130 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCr1ttPH1oCvIBFz-GzW1VGw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.205 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCK3RGFIOpCjiWkmnmjC3oWA&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.283 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCkCwn05r8fZuyPhRWhc1wfg&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.350 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UC5wHhXshb0w8eT1-Zl2iSMw&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.414 | ERROR    | app.services.youtube_service:_make_request:99 - ❌ YouTube API error: 403 Client Error: Forbidden for url: https://www.googleapis.com/youtube/v3/search?part=snippet&channelId=UCx2E8M4HDL8A1Hpa4LKzaWQ&eventType=live&type=video&maxResults=3&key=AIzaSyDtZIVY3lnBiS2muwVZurY8ToaLeO2zMtM
+2026-03-04 13:39:22.415 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] youtube_live/YouTube News Channels: 0 posts
+2026-03-04 13:54:22.433 | INFO     | app.services.rss_crawler:crawl_all:232 - Starting crawl of 4 active sources from DB...
+2026-03-04 13:54:24.565 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:24.764 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:24.928 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "คนละครึ่งพลัสเฟส 2" อัปเดตล่าสุด วิธีลงทะเบียนผ่า...
+2026-03-04 13:54:26.252 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:26.425 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:26.611 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: สตูล แห่เติมน้ำมันจนเกลี้ยงปั๊ม จังหวัดออกตรวจสอบ ...
+2026-03-04 13:54:27.978 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:28.150 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:28.369 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “วราวุธ” อู้ฟู่ 765 ล้านพ้นเก้าอี้สส. ครองที่ดินจ....
+2026-03-04 13:54:29.965 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:30.143 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:30.283 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “พี่เต้” เปิดตัวพรรคก้าวล้ำ ชู “กองทัพเจได-กทม.บิน...
+2026-03-04 13:54:31.654 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:31.824 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:31.978 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: แตกตื่นกลัวน้ำมันขาด! ชาวฝรั่งเศสแห่เติมน้ำมัน หลั...
+2026-03-04 13:54:33.309 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:33.468 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:33.646 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “ทนายตั้ม” ขึ้นศาลเผชิญหน้า “เจ๊อ้อย” สู้คดีฉ้อโกง...
+2026-03-04 13:54:34.983 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:35.152 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:35.382 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “เจ๊แมว” บุกผู้ตรวจการแผ่นดิน ร้องเชือด “อนุทิน” โ...
+2026-03-04 13:54:36.670 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:36.842 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:36.984 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: BYD ลดราคารถไฟฟ้าสูงสุดถึง 130,000 บาท จัดโปรโมชั่...
+2026-03-04 13:54:38.244 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:38.421 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:38.583 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ปลัด ก.พลังงาน แย้ม พร้อมใช้แคมเปญประหยัดพลังงานช่...
+2026-03-04 13:54:39.861 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:40.027 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:40.198 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: เปิดภาพชัด “จันทรุปราคาเต็มดวง” สีแดงอิฐ ชมครั้งถั...
+2026-03-04 13:54:41.710 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:41.875 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:42.053 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไต้หวันสั่งฟ้อง 62 ราย โยง "Prince Group" กัมพูชา ...
+2026-03-04 13:54:44.280 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:44.464 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:44.608 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ราคาน้ำมันสหรัฐฯ พุ่ง หลังสงครามตะวันออกกลางปะทุ ก...
+2026-03-04 13:54:45.927 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:46.105 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:46.270 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: แห่ตุนน้ำมัน จันทบุรี-เลย คึกคัก หวั่นสงครามตะวันอ...
+2026-03-04 13:54:47.623 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:47.794 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:47.962 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: การท่าเรือฯ ยืนยันบริการ 5 ท่าเรือหลัก ยังไม่ปรับค...
+2026-03-04 13:54:49.271 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:49.448 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:49.629 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: สว.นันทนา ซัดรัฐบาลรับมือวิกฤตสงครามตะวันออกกลาง แ...
+2026-03-04 13:54:50.926 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:51.088 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:51.266 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: “อนุทิน” ไม่ตอบวางตัว “บิ๊กแดง-บิ๊กโด่ง” นั่ง รมว....
+2026-03-04 13:54:52.647 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:52.940 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:53.136 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: "ราคาทอง 1 บาทวันนี้" 4 มีนาคม 2569 อัปเดตล่าสุด ท...
+2026-03-04 13:54:54.486 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:54.654 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:54.878 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ไม่จำเป็นต้องกักตุนน้ำมัน นายกฯ ขอประชาชนใช้ชีวิตป...
+2026-03-04 13:54:56.227 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:56.394 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:56.573 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: 5 เดือนแรก ปีงบ 69 กรมสรรพสามิต จับผู้กระทำผิดกฎหม...
+2026-03-04 13:54:57.892 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:54:58.051 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:54:58.218 | DEBUG    | app.services.rss_crawler:_fetch_feed:193 - [RSS] No specific location for: ชาวอิหร่านแห่ไว้อาลัยให้นักเรียนที่เสียชีวิตหลังโร...
+2026-03-04 13:54:58.225 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Khaosod Latest: 
+2026-03-04 13:54:58.225 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Thai PBS: 
+2026-03-04 13:54:58.225 | ERROR    | app.services.rss_crawler:_fetch_feed:217 - Error fetching Matichon News: 
+2026-03-04 13:54:58.226 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/Thairath Latest: 5 posts
+2026-03-04 13:54:58.227 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: "คนละครึ่งพลัสเฟส 2" อัปเดตล่าสุด วิธีลงทะเบียนผ่า... (no exact location)
+2026-03-04 13:54:58.228 | DEBUG    | app.main:crawl_and_store:77 - [Map] No marker: สตูล แห่เติมน้ำมันจนเกลี้ยงปั๊ม จังหวัดออกตรวจสอบ ... (no exact location)
+2026-03-04 13:54:58.233 | INFO     | app.main:crawl_and_store:91 - [RSS] Markers: 0 with location, 2 without location
+2026-03-04 13:54:58.234 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] rss/total: 0 posts
+2026-03-04 13:54:59.628 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:55:00.249 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/thairath
+2026-03-04 13:55:33.459 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 13:55:33.459 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from thairath
+2026-03-04 13:55:34.888 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 13:55:34.888 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 13:55:34.924 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 13:55:34.924 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/thairath: 1 posts
+2026-03-04 13:55:35.009 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 13:55:35.142 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: Thairath - บิณฑ์ บรรลือฤทธิ์ เป็นห่วงชาวไทยที่อยู่ในตะวันออกก...
+2026-03-04 13:55:35.753 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/khaosod
+2026-03-04 16:11:32.801 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 16:11:32.802 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from khaosod
+2026-03-04 18:02:10.954 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:02:11.232 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:02:11.386 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:02:11.386 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/khaosod: warning
+2026-03-04 18:02:12.489 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/ThairathChiangraiTeam
+2026-03-04 18:02:45.137 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 18:02:45.137 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from ThairathChiangraiTeam
+2026-03-04 18:02:46.569 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:02:46.665 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:02:46.864 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: ดอยสุเทพ (0.75)
+2026-03-04 18:02:46.864 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 18:02:46.864 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/ThairathChiangraiTeam: 1 posts
+2026-03-04 18:02:46.864 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: THAIRATHCHIANGRAITEAM at เชียงใหม่
+2026-03-04 18:02:47.439 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/localnews2010
+2026-03-04 18:03:20.553 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 18:03:20.553 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from localnews2010
+2026-03-04 18:03:22.262 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:03:22.374 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:03:22.506 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:03:22.507 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/localnews2010: warning
+2026-03-04 18:03:23.095 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/newstransborder
+2026-03-04 18:03:53.105 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 18:03:53.105 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from newstransborder
+2026-03-04 18:03:54.837 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:03:54.998 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:03:55.196 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 18:03:55.196 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 18:03:55.196 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/newstransborder: 1 posts
+2026-03-04 18:03:55.196 | INFO     | app.main:crawl_and_store:146 - [FB Map] Marker added: NEWSTRANSBORDER at เชียงราย
+2026-03-04 18:03:55.788 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/chiangrai108
+2026-03-04 18:04:25.765 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 18:04:25.765 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from chiangrai108
+2026-03-04 18:04:27.528 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:04:27.652 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:04:27.745 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 18:04:27.745 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/chiangrai108: warning
+2026-03-04 18:04:28.314 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/profile.php?id=61574553875967
+2026-03-04 18:04:58.597 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 1 posts from page
+2026-03-04 18:04:58.597 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 1 posts from profile.php?id=61574553875967
+2026-03-04 18:05:00.357 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:05:00.527 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:05:00.640 | INFO     | app.services.facebook_service:_process_posts_with_location:254 - [FB] Location found: เชียงราย (0.95)
+2026-03-04 18:05:00.640 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/profile.php?id=61574553875967: warning
+2026-03-04 18:05:01.193 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/drdarkth
+2026-03-04 18:05:31.363 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 2 posts from page
+2026-03-04 18:05:31.363 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 2 posts from drdarkth
+2026-03-04 18:05:33.248 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:05:33.400 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:05:33.501 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:05:33.604 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:05:33.653 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:05:33.653 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/drdarkth: warning
+2026-03-04 18:05:34.196 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/testpage123
+2026-03-04 18:05:51.311 | WARNING  | app.services.facebook_web_scraper:get_page_posts:111 - No [role='article'] found, trying alternative selectors...
+2026-03-04 18:06:28.458 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 0 posts from page
+2026-03-04 18:06:28.458 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 0 posts from testpage123
+2026-03-04 18:06:30.068 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:06:30.111 | WARNING  | app.services.memory_log:log_crawl:108 - [LOG] facebook/testpage123: warning
+2026-03-04 18:06:30.700 | INFO     | app.services.facebook_web_scraper:get_page_posts:91 - Scraping: https://www.facebook.com/TheReportersTH
+2026-03-04 18:07:00.550 | INFO     | app.services.facebook_web_scraper:_extract_posts:282 - Extracted 2 posts from page
+2026-03-04 18:07:00.550 | INFO     | app.services.facebook_web_scraper:get_page_posts:121 - Scraped 2 posts from TheReportersTH
+2026-03-04 18:07:02.114 | INFO     | app.services.ai_location_extractor:_init_ner:147 - PyThaiNLP NER engine initialized
+2026-03-04 18:07:02.222 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:07:02.381 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:07:02.486 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:07:02.536 | DEBUG    | app.services.facebook_service:_process_posts_with_location:259 - [FB] No specific location in content
+2026-03-04 18:07:02.536 | INFO     | app.services.facebook_service:get_page_posts_async:149 - Got 1 posts via Web Scraper
+2026-03-04 18:07:02.536 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] facebook/TheReportersTH: 1 posts
+2026-03-04 18:07:02.695 | ERROR    | app.services.ai_location_extractor:_extract_with_gemini:407 - Gemini API location extraction error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2026-03-04 18:07:02.849 | DEBUG    | app.main:crawl_and_store:157 - [FB Map] No marker for: THEREPORTERSTH - UPDATE: ‘ทูตอิหร่าน’ ไม่กังวล ‘ทูตสหรัฐฯ’ พบนายกฯ ...
+2026-03-04 18:07:02.877 | INFO     | app.main:crawl_and_store:175 - Intelligence Sync Completed. Added 4 social pulse items (2 with exact location).
+2026-03-04 18:07:02.879 | INFO     | app.services.youtube_service:__init__:87 - ✅ YouTube Service initialized
+2026-03-04 18:07:05.368 | INFO     | app.services.memory_log:log_crawl:104 - [LOG] youtube_live/YouTube News Channels: 0 posts
